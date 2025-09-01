@@ -1,0 +1,6 @@
+{
+  "detection_interval_ms": 10000,
+  "congestion_threshold": 10,
+  "daily_report_hour": 23,
+  "daily_report_minute": 59
+}
