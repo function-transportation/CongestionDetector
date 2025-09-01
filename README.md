@@ -4,7 +4,7 @@ Fairy Devices社が開発したカメラデバイス[THINKLET CUBE](https://mimi
 また、検出された人間の数に応じて、混雑度合いをリアルタイム通知します.  
 ユースケースとしては、イベントやお店における来場者数分析、混雑度チェックを想定しています.
 
-![アプリの概念図](https://github.com/function-transportation/fairydevices-edge-camera/blob/main/img/concepts.png)
+![アプリの概念図](https://github.com/function-transportation/CongestionDetector/blob/main/img/concepts.png)
 
 
 
